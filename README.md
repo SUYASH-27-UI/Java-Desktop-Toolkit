@@ -52,3 +52,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **45** | **Roman Numeral Converter** | Desktop utility to convert integers (1-3999) and Roman numerals bidirectionally. (`JFrame`, Numeral parsing) |
 | **46** | **Base64 Codec Tool** | Desktop developer utility to encode and decode Base64 strings. (`JFrame`, `Base64`) |
 | **47** | **JSON Formatter & Validator** | Desktop developer utility to format, minify, and validate JSON text. (`JFrame`, Token formatting) |
+| **48** | **Loan EMI Calculator** | Desktop finance utility to compute monthly EMI, interest, and total repayment. (`JFrame`, Amortization math) |
