@@ -54,3 +54,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **47** | **JSON Formatter & Validator** | Desktop developer utility to format, minify, and validate JSON text. (`JFrame`, Token formatting) |
 | **48** | **Loan EMI Calculator** | Desktop finance utility to compute monthly EMI, interest, and total repayment. (`JFrame`, Amortization math) |
 | **49** | **IPv4 Subnet Calculator** | Desktop networking utility to compute CIDR network, broadcast, mask, and host count. (`JFrame`, Bitwise IPv4) |
+| **50** | **Regex Pattern Tester** | Desktop developer utility to test regular expressions and list matches. (`JFrame`, `Pattern`, `Matcher`) |
