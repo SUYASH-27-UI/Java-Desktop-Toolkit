@@ -57,3 +57,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **50** | **Regex Pattern Tester** | Desktop developer utility to test regular expressions and list matches. (`JFrame`, `Pattern`, `Matcher`) |
 | **51** | **CSV Data Inspector** | Desktop data utility to inspect CSV structure and numeric column stats. (`JFrame`, CSV parsing) |
 | **52** | **UUID & Token Generator** | Desktop developer utility to generate UUIDv4 and secure hex tokens. (`JFrame`, `UUID`, `SecureRandom`) |
+| **53** | **Pomodoro Focus Timer** | Desktop productivity timer for focus and break intervals with session tracking. (`JFrame`, `Timer`) |
