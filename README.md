@@ -58,3 +58,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **51** | **CSV Data Inspector** | Desktop data utility to inspect CSV structure and numeric column stats. (`JFrame`, CSV parsing) |
 | **52** | **UUID & Token Generator** | Desktop developer utility to generate UUIDv4 and secure hex tokens. (`JFrame`, `UUID`, `SecureRandom`) |
 | **53** | **Pomodoro Focus Timer** | Desktop productivity timer for focus and break intervals with session tracking. (`JFrame`, `Timer`) |
+| **54** | **Prime & GCD/LCM Calculator** | Desktop math utility to compute GCD, LCM, and prime status of two integers. (`JFrame`, Euclidean GCD) |
