@@ -60,3 +60,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **53** | **Pomodoro Focus Timer** | Desktop productivity timer for focus and break intervals with session tracking. (`JFrame`, `Timer`) |
 | **54** | **Prime & GCD/LCM Calculator** | Desktop math utility to compute GCD, LCM, and prime status of two integers. (`JFrame`, Euclidean GCD) |
 | **55** | **Compound Interest Calculator** | Desktop finance utility to project compound growth with monthly contributions. (`JFrame`, Compound loop) |
+| **56** | **BMI & Hydration Calculator** | Desktop health utility to calculate BMI category and estimated daily water intake. (`JFrame`, Health metrics) |
