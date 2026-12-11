@@ -63,3 +63,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **56** | **BMI & Hydration Calculator** | Desktop health utility to calculate BMI category and estimated daily water intake. (`JFrame`, Health metrics) |
 | **57** | **Number Base Converter** | Desktop utility to convert numbers across Binary, Octal, Decimal, and Hexadecimal. (`JFrame`, Radix parsing) |
 | **58** | **Aspect Ratio & Scaler** | Desktop media utility to compute simplified aspect ratios and scale resolutions proportionally. (`JFrame`, Ratio scaling) |
+| **59** | **File Checksum & Verifier** | Desktop security utility to compute and verify file hashes (SHA-256/512/1, MD5). (`JFileChooser`, `MessageDigest`) |
