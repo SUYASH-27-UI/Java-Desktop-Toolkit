@@ -64,3 +64,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **57** | **Number Base Converter** | Desktop utility to convert numbers across Binary, Octal, Decimal, and Hexadecimal. (`JFrame`, Radix parsing) |
 | **58** | **Aspect Ratio & Scaler** | Desktop media utility to compute simplified aspect ratios and scale resolutions proportionally. (`JFrame`, Ratio scaling) |
 | **59** | **File Checksum & Verifier** | Desktop security utility to compute and verify file hashes (SHA-256/512/1, MD5). (`JFileChooser`, `MessageDigest`) |
+| **60** | **Simple vs. Compound Comparator** | Desktop finance utility to compare simple and annual compound interest totals. (`JFrame`, Interest math) |
