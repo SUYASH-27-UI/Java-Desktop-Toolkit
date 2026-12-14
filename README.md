@@ -66,3 +66,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **59** | **File Checksum & Verifier** | Desktop security utility to compute and verify file hashes (SHA-256/512/1, MD5). (`JFileChooser`, `MessageDigest`) |
 | **60** | **Simple vs. Compound Comparator** | Desktop finance utility to compare simple and annual compound interest totals. (`JFrame`, Interest math) |
 | **61** | **Reading Time & Keywords Analyzer** | Desktop writing utility to estimate reading time and rank frequent words. (`JFrame`, Frequency map) |
+| **62** | **Unix Epoch Converter** | Desktop developer utility for bidirectional Unix epoch and UTC/local date-time conversion. (`JFrame`, `java.time.Instant`) |
