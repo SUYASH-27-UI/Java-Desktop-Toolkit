@@ -68,3 +68,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **61** | **Reading Time & Keywords Analyzer** | Desktop writing utility to estimate reading time and rank frequent words. (`JFrame`, Frequency map) |
 | **62** | **Unix Epoch Converter** | Desktop developer utility for bidirectional Unix epoch and UTC/local date-time conversion. (`JFrame`, `java.time.Instant`) |
 | **63** | **Kanban Mini Task Board** | Desktop workflow board to manage and move tasks across To Do, In Progress, and Done columns. (`JList`, `DefaultListModel`) |
+| **64** | **Bitwise Mask Inspector** | Desktop systems utility to inspect active bits and perform bitwise AND, OR, and XOR operations. (`JFrame`, Bitwise ops) |
