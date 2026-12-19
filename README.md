@@ -71,3 +71,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **64** | **Bitwise Mask Inspector** | Desktop systems utility to inspect active bits and perform bitwise AND, OR, and XOR operations. (`JFrame`, Bitwise ops) |
 | **65** | **Caesar & ROT13 Cipher Tool** | Desktop text utility to encrypt and decrypt messages with custom shift keys or ROT13. (`JFrame`, Modulo shift) |
 | **66** | **Battery Charge Estimator** | Desktop hardware utility to estimate charge duration and wall energy draw. (`JFrame`, Power math) |
+| **67** | **SQL IN Clause Formatter** | Desktop DB utility to deduplicate, quote, and format bulk values into SQL IN clauses. (`JFrame`, `LinkedHashSet`) |
