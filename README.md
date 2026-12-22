@@ -74,3 +74,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **67** | **SQL IN Clause Formatter** | Desktop DB utility to deduplicate, quote, and format bulk values into SQL IN clauses. (`JFrame`, `LinkedHashSet`) |
 | **68** | **Weighted Roll Simulator** | Desktop simulation utility for weighted random sampling and distribution checks. (`JFrame`, Cumulative weights) |
 | **69** | **Salary CTC Estimator** | Desktop payroll utility to estimate taxable income, tax, and monthly take-home pay. (`JFrame`, Pay breakdown) |
+| **70** | **Text Diff Inspector** | Desktop QA utility to compute LCS line diffs and add/remove counts. (`JFrame`, LCS DP) |
