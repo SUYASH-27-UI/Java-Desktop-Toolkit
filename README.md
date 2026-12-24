@@ -76,3 +76,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **69** | **Salary CTC Estimator** | Desktop payroll utility to estimate taxable income, tax, and monthly take-home pay. (`JFrame`, Pay breakdown) |
 | **70** | **Text Diff Inspector** | Desktop QA utility to compute LCS line diffs and add/remove counts. (`JFrame`, LCS DP) |
 | **71** | **CSV Column Profiler** | Desktop data utility to compute column stats and IQR outliers from CSV files. (`JFrame`, `JFileChooser`) |
+| **72** | **Log Level & Spike Profiler** | Desktop observability utility to compute log severity histograms and error bursts. (`JFrame`, Regex scan) |
