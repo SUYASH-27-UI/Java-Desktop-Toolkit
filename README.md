@@ -78,3 +78,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **71** | **CSV Column Profiler** | Desktop data utility to compute column stats and IQR outliers from CSV files. (`JFrame`, `JFileChooser`) |
 | **72** | **Log Level & Spike Profiler** | Desktop observability utility to compute log severity histograms and error bursts. (`JFrame`, Regex scan) |
 | **73** | **Duplicate File Scanner** | Desktop storage utility to group files by size and detect exact SHA-256 duplicates. (`JFrame`, `SwingWorker`) |
+| **74** | **JSON Key-Path Flattener** | Desktop QA utility to flatten nested JSON into dot-paths with type audit. (`JFrame`, Recursive parser) |
