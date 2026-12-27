@@ -79,3 +79,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **72** | **Log Level & Spike Profiler** | Desktop observability utility to compute log severity histograms and error bursts. (`JFrame`, Regex scan) |
 | **73** | **Duplicate File Scanner** | Desktop storage utility to group files by size and detect exact SHA-256 duplicates. (`JFrame`, `SwingWorker`) |
 | **74** | **JSON Key-Path Flattener** | Desktop QA utility to flatten nested JSON into dot-paths with type audit. (`JFrame`, Recursive parser) |
+| **75** | **Cron Next-Run Evaluator** | Desktop scheduler utility to validate 5-field cron rules and preview upcoming runs. (`JFrame`, `BitSet`) |
