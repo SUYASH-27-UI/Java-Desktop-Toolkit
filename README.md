@@ -81,3 +81,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **74** | **JSON Key-Path Flattener** | Desktop QA utility to flatten nested JSON into dot-paths with type audit. (`JFrame`, Recursive parser) |
 | **75** | **Cron Next-Run Evaluator** | Desktop scheduler utility to validate 5-field cron rules and preview upcoming runs. (`JFrame`, `BitSet`) |
 | **76** | **Cron Field Explainer & Auditor** | Desktop QA utility to explain 5-field cron rules and preview upcoming runs. (`JFrame`, `BitSet`) |
+| **77** | **Dependency Cycle Auditor** | Desktop build utility to compute topological order and detect circular dependencies. (`JFrame`, Kahn's algo) |
