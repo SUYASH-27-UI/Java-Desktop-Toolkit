@@ -82,3 +82,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **75** | **Cron Next-Run Evaluator** | Desktop scheduler utility to validate 5-field cron rules and preview upcoming runs. (`JFrame`, `BitSet`) |
 | **76** | **Cron Field Explainer & Auditor** | Desktop QA utility to explain 5-field cron rules and preview upcoming runs. (`JFrame`, `BitSet`) |
 | **77** | **Dependency Cycle Auditor** | Desktop build utility to compute topological order and detect circular dependencies. (`JFrame`, Kahn's algo) |
+| **78** | **Thermal Budget Estimator** | Desktop hardware utility to compute thermal rise, headroom, and PWM fan bands. (`JFrame`, Thermal model) |
