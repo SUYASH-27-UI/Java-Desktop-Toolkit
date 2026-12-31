@@ -83,3 +83,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **76** | **Cron Field Explainer & Auditor** | Desktop QA utility to explain 5-field cron rules and preview upcoming runs. (`JFrame`, `BitSet`) |
 | **77** | **Dependency Cycle Auditor** | Desktop build utility to compute topological order and detect circular dependencies. (`JFrame`, Kahn's algo) |
 | **78** | **Thermal Budget Estimator** | Desktop hardware utility to compute thermal rise, headroom, and PWM fan bands. (`JFrame`, Thermal model) |
+| **79** | **Retry Backoff Simulator** | Desktop SRE utility to simulate exponential backoff, jitter modes, and retry budgets. (`JFrame`, Resiliency) |
