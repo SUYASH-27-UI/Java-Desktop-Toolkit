@@ -85,3 +85,4 @@ Topics: java, swing, gui-applications, desktop-apps, oop, java-projects, product
 | **78** | **Thermal Budget Estimator** | Desktop hardware utility to compute thermal rise, headroom, and PWM fan bands. (`JFrame`, Thermal model) |
 | **79** | **Retry Backoff Simulator** | Desktop SRE utility to simulate exponential backoff, jitter modes, and retry budgets. (`JFrame`, Resiliency) |
 | **80** | **Token Bucket Simulator** | Desktop API utility to simulate burst capacity, refill rates, and 429 drop counts. (`JFrame`, Rate limiting) |
+| **81** | **DDL Schema Auditor** | Desktop DB utility to check snake_case naming, primary keys, and FK indexes in SQL DDL. (`JFrame`, Regex parser) |
